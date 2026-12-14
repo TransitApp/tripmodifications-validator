@@ -263,7 +263,7 @@ function render() {
     skipped.innerHTML = '';
   }
   if (summary.serviceDates.length) {
-    skipped.innerHTML += `<p>Service dates covered: <span class="mono">${summary.serviceDates.join(' ')}</span></p>`;
+    skipped.innerHTML += `<p>Service dates covered: <span class="mono">${esc(summary.serviceDates.join(' '))}</span></p>`;
   }
 
   renderFindings();
